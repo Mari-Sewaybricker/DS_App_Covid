@@ -1,0 +1,8 @@
+.streamlit/secrets.toml
+Snowflake_Git_infos.txt
+owid-covid-data.txt
+.claude/
+__pycache__/
+*.pyc
+.venv/
+venv/

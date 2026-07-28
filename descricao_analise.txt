@@ -1,0 +1,13 @@
+Países analisados: Brasil, Estados Unidos, Índia, Alemanha, África do Sul e Japão.
+Período: 01/01/2021 a agosto de 2024 (a cobertura exata varia um pouco por país, pois a OWID
+parou de atualizar alguns indicadores em datas diferentes).
+
+Observação: os Estados Unidos tiveram o maior pico de novos casos em um único dia (5,65 milhões,
+em 16/01/2022, na onda da variante Ômicron), seguidos pela Índia (2,74 milhões em 09/05/2021,
+durante a onda da variante Delta). No entanto, ao normalizar pelo total de casos por milhão de
+habitantes, a Alemanha lidera (~461 mil casos por milhão), superando até os EUA (~306 mil) — ou
+seja, proporcionalmente, a Alemanha teve uma taxa de infecção acumulada maior que os EUA. Já a
+Índia, apesar de ser o país mais populoso da lista, aparece em último lugar nessa métrica
+(~32 mil casos por milhão), provavelmente por subnotificação e menor capacidade de testagem.
+Na vacinação completa, o Japão lidera (83,4% da população) e a África do Sul fica bem atrás
+(35,1%), mostrando uma disparidade relevante no ritmo de imunização entre os países.
